@@ -1,5 +1,7 @@
 # modem-emu
 
+[![part of D-Modem suite](https://raw.githubusercontent.com/D-Modem/brand/main/badges/d-modem-suite.svg)](https://github.com/D-Modem)
+
 modem-emu runs the original firmware of old modems in software. D-Modem uses
 these emulators to test interoperability against modems that are rare or
 broken. Each modem family has its own folder. The families share the CPU and
