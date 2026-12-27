@@ -30,7 +30,7 @@ File: `modem_emu/families/hayes/u21dump.py`.
    code continues to run when the external memory goes away.
 3. The code sends `U21 READY` on the XF pin. Then it reads the four
    signature words at program address 0x07F0 again and again. It sends a
-   `.` approximately each 0.3 s (at a 40 MHz crystal).
+   `.` about each 0.3 s (at a 40 MHz crystal).
 4. The operator sets MP/MC to 0. The signature words change (now they are
    ROM words), and the code sends `GO`.
 5. The code reads 0x0000-0x0FFF with TBLR and sends each word as hex text.
@@ -77,7 +77,7 @@ sockets take.
    8N1, log to a file).
 4. Apply power. Look for `U21 READY` and then dots.
 5. Close the switch (MP/MC = 0). Look for `GO`, then the lines of
-   hex words. Wait for three `END` lines (approximately 80 seconds at 9600
+   hex words. Wait for three `END` lines (about 80 seconds at 9600
    baud).
 6. Disconnect the power. Remove the resistor and the switch, and put pin 1
    back as it was.
